@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Numbers & Date</title>
+</head>
+<body style="font-family: Arial; text-align:center; margin-top:40px;">
+
+  <h1 style="color:purple;">Random Numbers and Date</h1>
+  <button onclick="showRandomStuff()">Click to Generate</button>
+
+  <h3 id="numbers"></h3>
+  <h3 id="date"></h3>
+  <h3 id="rounded"></h3>
+
+  <script>
+    function showRandomStuff() {
+      
+      var nums = "";
+      for (var i = 0; i < 5; i++) {
+        nums += Math.floor(Math.random() * 100) + " ";
+      }
+      document.getElementById("numbers").innerHTML = "Random numbers: " + nums;
+
+      
+      var today = Date();
+      document.getElementById("date").innerHTML = "Current Date: " + today;
+
+      
+      var randomNum = Math.random() * 50;
+      document.getElementById("rounded").innerHTML = "Random rounded number: " + Math.round(randomNum);
+    }
+  </script>
+
+</body>
+</html>
